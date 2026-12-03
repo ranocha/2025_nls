@@ -6,12 +6,18 @@
 This repository contains information and code to reproduce the results presented
 in the article
 ```bibtex
-@online{ranocha2025high,
+@article{ranocha2026high,
   title={High-order mass- and energy-conserving methods for the
-         nonlinear {S}chrödinger equation and its hyperbolization},
+         nonlinear {S}chr{\"o}dinger equation and its hyperbolization},
   author={Ranocha, Hendrik and Ketcheson, David I},
-  year={2025},
-  month={10},
+  journal={SIAM Journal on Scientific Computing},
+  volume={48},
+  number={6},
+  pages={A3691--A3716},
+  year={2026},
+  month={12},
+  publisher={SIAM},
+  doi={10.1137/25M1812208},
   eprint={2510.14335},
   eprinttype={arxiv},
   eprintclass={math.NA}
